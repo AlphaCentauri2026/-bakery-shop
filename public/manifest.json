@@ -1,0 +1,57 @@
+{
+  "name": "Sweet Delights Bakery",
+  "short_name": "Sweet Delights",
+  "description": "Freshly baked artisan goods and custom cakes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef7ed",
+  "theme_color": "#d4a574",
+  "orientation": "portrait-primary",
+  "categories": ["food", "shopping"],
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/images/website assets/Bright_and_inviting_artisan_bakery_interior_0.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/website assets/Bright_and_inviting_artisan_bakery_interior_0.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Order Online",
+      "short_name": "Order",
+      "description": "Place your order for fresh baked goods",
+      "url": "/ordering",
+      "icons": [
+        {
+          "src": "/images/website assets/Customer_using_a_smartphone_to_order_bakery_0.jpg",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Our Products",
+      "short_name": "Products",
+      "description": "Browse our fresh baked selection",
+      "url": "/products",
+      "icons": [
+        {
+          "src": "/images/website assets/Assortment_of_fresh_pastries_like_croissant_0.jpg",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
